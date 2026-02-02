@@ -1,0 +1,62 @@
+.cro1-v1 .footer-light {
+    margin-bottom: 210px;
+}
+.cro1-sticky-cta {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.8);
+    padding: 24px 0;
+    z-index: 1000;
+    text-align: center;
+    margin-bottom: 0 !important;
+}
+/* adjust button layout for mobile & tablet */
+@media (max-width: 767px) {
+    .cro1-sticky-cta {
+        padding: 24px 32pxpx;
+    }
+    .cro1-sticky-cta .cta-teaser__link {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+@media (min-width: 768px) and (max-width: 819px) {
+    .cro1-sticky-cta {
+        padding: 24px 40px;
+    }
+    .cro1-sticky-cta .cta-teaser__link {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+@media (min-width: 820px) and (max-width: 1024px) {
+    .cro1-sticky-cta {
+        padding: 24px 60px;
+    }
+    .cro1-sticky-cta .cta-teaser__link {
+        width: 50%;
+        margin: 0 auto;
+    }
+}
+
+/* Layout adjustments for changes from rearranging content */
+.cro1-v1 .layout--full-width .vertical-rhythm .vr-medium {
+     margin-top: 48px !important;
+}
+@media (min-width: 1024px) {
+    .cro1-v1 .layout--full-width .vertical-rhythm .vr-medium {
+        margin-top: 80px !important;
+    }
+}
+@media (min-width: 576px) {
+    .cro1-v1 .layout--full-width .vertical-rhythm .vr-medium {
+        margin-top: 48px !important;
+    }
+}
+
+.cro1-buderus .promotion-banner-generic__section-text p {
+    margin-bottom: 0 !important;
+}
